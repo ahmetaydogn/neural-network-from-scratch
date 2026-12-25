@@ -178,7 +178,6 @@ class Sequential:
         return epoch_losses
 
 
-    # It calculates; how much we fucked up
     # It's just for monitoring, training doesn't need this at all (the thermometer, not the compass)
     # Returns a single number: the average loss over the batch
     def loss_value(self, predictions: np.ndarray, y: np.ndarray) -> float:
